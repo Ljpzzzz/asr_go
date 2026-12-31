@@ -1,0 +1,2 @@
+package = sherpa.capi
+headers = sherpa-onnx/c-api/c-api.h
